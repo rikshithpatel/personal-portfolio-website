@@ -2,8 +2,6 @@
 
 A responsive personal portfolio website showcasing my skills, education, interests and contact details.
 
-🔗 **Live site:** https://rikshithpatel.github.io/portfolio/
-
 ## Features
 
 - Fully responsive layout (desktop, tablet and mobile)
